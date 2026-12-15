@@ -21,7 +21,7 @@ Dernière mise-à-jour le :  2026-12-15.
 
 ## Méthodes de traitement des données :
 <Si applicable, décrire le traitement des données et inclure tout détail pouvant être important pour réutiliser ou reproduire les données. Commenter chaque étape.
-Par exemple, inclure les méthodes de nettoyage et d’analyse ; les codes et/ou algorithmes ; les procédés d’anonymisation ou de pseudonymisation pour les données sensibles concernant les humains ou des espèces menacées>
+*Par exemple*, inclure les méthodes de nettoyage et d’analyse ; les codes et/ou algorithmes ; les procédés d’anonymisation ou de pseudonymisation pour les données sensibles concernant les humains ou des espèces menacées>
 
 ## Autres informations contextuelles :
 <Toute information que vous considérez importante pour évaluer la qualité du jeu de données ou pour sa réutilisation : par exemple, des informations concernant les logiciels nécessaires pour interpréter les données.
